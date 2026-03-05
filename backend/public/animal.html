@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Ugly Animal</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div class="smash-pass-container">
+      <h1 class="animal-title">Smash or Pass</h1>
+
+      <!-- card qui affiche l'animal courant -->
+      <div class="card" id="animalCard">
+        <img id="animalImage" src="" alt="Ugly Animal" />
+        <h2 id="animalName"></h2>
+        <div class="stats">
+          <p>Ugliness: <span id="ugliness"></span></p>
+          <p>Charisma: <span id="charisma"></span></p>
+          <p>Special Power: <span id="specialPower"></span></p>
+        </div>
+        <div class="button-row">
+          <button id="adoptBtn" class="btn adopt">❤️ Adopt</button>
+          <button id="passBtn" class="btn pass">❌ Too Ugly</button>
+          <button id="skipBtn" class="btn skip">⏭ Skip</button>
+        </div>
+      </div>
+
+      <!-- compteurs et taux -->
+      <div class="counters">
+        <p>Adopted: <span id="adoptedCount">0</span></p>
+        <p>Rejected: <span id="rejectedCount">0</span></p>
+        <p>Adoption Rate: <span id="adoptionRate">0%</span></p>
+      </div>
+
+      <div class="home-link">
+        <a href="index.html">← Back to Home</a>
+      </div>
+    </div>
+
+    <!-- separation JS via fichier externe -->
+    <script type="module" src="scripts/app.js"></script>
+  </body>
+</html>
